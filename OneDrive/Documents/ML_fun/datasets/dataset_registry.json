@@ -1,0 +1,131 @@
+{
+  "classification": {
+    "iris": {
+      "source": "sklearn",
+      "size": "small",
+      "features": 4,
+      "classes": 3,
+      "description": "Classic flower classification dataset",
+      "url": null,
+      "loader": "sklearn.datasets.load_iris"
+    },
+    "titanic": {
+      "source": "seaborn",
+      "size": "medium",
+      "features": 12,
+      "classes": 2,
+      "description": "Passenger survival prediction",
+      "url": null,
+      "loader": "seaborn.load_dataset"
+    },
+    "wine_quality": {
+      "source": "uci",
+      "size": "large",
+      "features": 11,
+      "classes": 6,
+      "description": "Wine quality classification",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv",
+      "loader": "pandas.read_csv"
+    },
+    "mnist": {
+      "source": "tensorflow_datasets",
+      "size": "large",
+      "features": 784,
+      "classes": 10,
+      "description": "Handwritten digit recognition",
+      "url": null,
+      "loader": "tensorflow_datasets.load"
+    },
+    "cifar10": {
+      "source": "tensorflow_datasets",
+      "size": "xlarge",
+      "features": 3072,
+      "classes": 10,
+      "description": "Object recognition in images",
+      "url": null,
+      "loader": "tensorflow_datasets.load"
+    }
+  },
+  "regression": {
+    "california_housing": {
+      "source": "sklearn",
+      "size": "medium",
+      "features": 8,
+      "target": "continuous",
+      "description": "California housing prices",
+      "url": null,
+      "loader": "sklearn.datasets.fetch_california_housing"
+    },
+    "boston_housing": {
+      "source": "sklearn",
+      "size": "small",
+      "features": 13,
+      "target": "continuous",
+      "description": "Boston housing prices (deprecated)",
+      "deprecated": true,
+      "alternative": "california_housing",
+      "url": null,
+      "loader": "sklearn.datasets.load_boston"
+    },
+    "stock_prices": {
+      "source": "yahoo_finance",
+      "size": "variable",
+      "features": 6,
+      "target": "continuous",
+      "description": "Stock price prediction",
+      "symbol": "AAPL",
+      "period": "5y",
+      "loader": "yfinance.download"
+    },
+    "crypto_prices": {
+      "source": "yahoo_finance",
+      "size": "variable",
+      "features": 6,
+      "target": "continuous",
+      "description": "Cryptocurrency price prediction",
+      "symbol": "BTC-USD",
+      "period": "2y",
+      "loader": "yfinance.download"
+    }
+  },
+  "clustering": {
+    "customer_segments": {
+      "source": "kaggle",
+      "size": "medium",
+      "features": 5,
+      "description": "Mall customer segmentation",
+      "competition": "mall-customers",
+      "url": "https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python",
+      "loader": "pandas.read_csv"
+    },
+    "market_basket": {
+      "source": "uci",
+      "size": "large",
+      "features": "variable",
+      "description": "Online retail transactions",
+      "name": "online_retail",
+      "url": "https://archive.ics.uci.edu/ml/datasets/online+retail",
+      "loader": "pandas.read_excel"
+    }
+  },
+  "timeseries": {
+    "weather_data": {
+      "source": "openweather",
+      "size": "large",
+      "features": 10,
+      "description": "Weather forecasting data",
+      "location": "multiple",
+      "api_required": true,
+      "loader": "custom"
+    },
+    "sales_forecast": {
+      "source": "kaggle",
+      "size": "xlarge",
+      "features": 16,
+      "description": "Walmart sales forecasting",
+      "name": "walmart-recruiting",
+      "url": "https://www.kaggle.com/c/walmart-recruiting-store-sales-forecasting",
+      "loader": "pandas.read_csv"
+    }
+  }
+}
